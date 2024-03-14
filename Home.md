@@ -1,28 +1,6 @@
 # Monitoring PC through Ethernet / Wifi with VNC viewer
 
-Identify ethernet / wifi adapter
-
-```bash
-ifconfig
-sudo apt install -y nano
-sudo nano /etc/network/interfaces
-```
-Delete all text and then copy the following code:
-
-```bash
-auto lo
-iface lo inet loopback
-auto eth0 //eth0 = Refers to ethernet adapter 
-iface eth0 inet static
-address 192.168.123.23 // 23 is free to choose IP
-netmask 255.255.255.0 //default
-```
-Restart network interface
-```bash
-sudo systemctl networking restart
-```
 # Enabling Desktop Sharing
-Note: Desktop Sharing in Fresh installed Jetpack on Xavier NX is Crash, we need to solve that by following this [Link](http://vrzin.blogspot.com/2019/09/fix-desktop-sharing-setting-on-l4t.html)
 
 1. Open the Activities overview and start typing Desktop Sharing.
 2. After launching the utility, you can easily enable VNC server in Ubuntu by checking the boxes that say:
