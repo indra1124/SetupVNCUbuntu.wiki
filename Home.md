@@ -20,7 +20,7 @@ sudo apt install -y dconf-editor
    - When it opens, navigate to org -> gnome -> desktop -> remote-access, and uncheck the value of “require-encryption” in right.
 3. Reboot
 
-# Dummy video driver for ubuntu
+# Install Dummy video driver for ubuntu
 For set screen resolution without monitor in vnc viewer run the following command in the terminal (Ctrl+Alt+T) one at a time:
 ```bash
 sudo apt-get install xserver-xorg-core
@@ -56,7 +56,12 @@ Section "Screen"
   EndSubSection
 EndSection
 ```
-
+# Uninstall Dummy video driver for ubuntu
+Removing dummy video driver using this code : 
+```bash
+sudo apt remove xserver-xorg-video-dummy
+sudo apt autoclean && sudo apt autoremove
+```
 
 
 Copyright © 2024, The instructions contained remains the property of Customade Costumes & Merchandise Pte. Ltd. and PT D'Costume Magnifique. Do not executed or delivered by another company without the express permission of the owners.
